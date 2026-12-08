@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-11-15T10:15:00Z",
+  "run_id": "run_001",
+  "session_id": "sess_101",
+  "session_date": "2026-11-15",
+  "customer_id": "CUST_01",
+  "turn_id": 1,
+  "step_index": 1,
+  "event_type": "llm_call",
+  "component": "react_loop",
+  "name": "gpt-4o-mini",
+  "language_mode": "en",
+  "input_tokens": 620,
+  "output_tokens": 145,
+  "total_tokens": 765,
+  "latency_ms": 480,
+  "success": true,
+  "error_code": null,
+  "metadata": {
+    "prompt_version": "v1",
+    "temperature": 0.2,
+    "idempotency_key": null
+  }
+}
