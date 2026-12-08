@@ -1,0 +1,159 @@
+{
+  "business_rules": {
+    "operating_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+    "cancellation_cutoff_hours": 12,
+    "max_reschedules_per_visit": 2
+  },
+  "customers": {
+    "CUST_01": {
+      "customer_id": "CUST_01",
+      "name": "Aarav Sharma",
+      "city_area": "Indiranagar",
+      "preferred_language": "hinglish",
+      "preferred_slot": "morning",
+      "saved_preferences": {},
+      "past_events": []
+    },
+    "CUST_02": {
+      "customer_id": "CUST_02",
+      "name": "Meera Nair",
+      "city_area": "Koramangala",
+      "preferred_language": "en",
+      "preferred_slot": "afternoon",
+      "saved_preferences": {},
+      "past_events": []
+    },
+    "CUST_03": {
+      "customer_id": "CUST_03",
+      "name": "Rohan Kulkarni",
+      "city_area": "Whitefield",
+      "preferred_language": "en",
+      "preferred_slot": "evening",
+      "saved_preferences": {},
+      "past_events": []
+    }
+  },
+  "appliances": {
+    "APP_101": {
+      "appliance_id": "APP_101",
+      "customer_id": "CUST_01",
+      "appliance_type": "split_ac",
+      "brand": "CoolBreeze",
+      "model": "CB-1.5T-INV",
+      "warranty_status": "active",
+      "warranty_expiry": "2027-06-30"
+    },
+    "APP_102": {
+      "appliance_id": "APP_102",
+      "customer_id": "CUST_01",
+      "appliance_type": "front_load_washing_machine",
+      "brand": "SpinCare",
+      "model": "SC-7KG-FL",
+      "warranty_status": "expired",
+      "warranty_expiry": "2025-02-15"
+    },
+    "APP_103": {
+      "appliance_id": "APP_103",
+      "customer_id": "CUST_02",
+      "appliance_type": "double_door_refrigerator",
+      "brand": "FrostGuard",
+      "model": "FG-340L",
+      "warranty_status": "active",
+      "warranty_expiry": "2027-11-10"
+    },
+    "APP_104": {
+      "appliance_id": "APP_104",
+      "customer_id": "CUST_03",
+      "appliance_type": "microwave_oven",
+      "brand": "HeatWave",
+      "model": "HW-28L-CONV",
+      "warranty_status": "expired",
+      "warranty_expiry": "2024-08-01"
+    }
+  },
+  "slots": [
+    {
+      "slot_id": "SLOT_01",
+      "date": "2026-11-16",
+      "window": "09:00-12:00",
+      "area": "Indiranagar",
+      "technician_id": "TECH_01",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT_02",
+      "date": "2026-11-16",
+      "window": "14:00-17:00",
+      "area": "Indiranagar",
+      "technician_id": "TECH_02",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT_03",
+      "date": "2026-11-17",
+      "window": "09:00-12:00",
+      "area": "Indiranagar",
+      "technician_id": "TECH_01",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT_04",
+      "date": "2026-11-17",
+      "window": "14:00-17:00",
+      "area": "Koramangala",
+      "technician_id": "TECH_03",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT_05",
+      "date": "2026-11-20",
+      "window": "10:00-13:00",
+      "area": "Indiranagar",
+      "technician_id": "TECH_01",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT_06",
+      "date": "2026-11-24",
+      "window": "09:00-12:00",
+      "area": "Indiranagar",
+      "technician_id": "TECH_02",
+      "available": true
+    }
+  ],
+  "visits": {
+    "VIS_201": {
+      "visit_id": "VIS_201",
+      "customer_id": "CUST_01",
+      "appliance_id": "APP_101",
+      "slot_id": "SLOT_02",
+      "date": "2026-11-16",
+      "window": "14:00-17:00",
+      "issue": "AC cooling low",
+      "status": "booked",
+      "reschedule_count": 0
+    },
+    "VIS_202": {
+      "visit_id": "VIS_202",
+      "customer_id": "CUST_02",
+      "appliance_id": "APP_103",
+      "slot_id": "SLOT_04",
+      "date": "2026-11-17",
+      "window": "14:00-17:00",
+      "issue": "Fridge door seal leak",
+      "status": "booked",
+      "reschedule_count": 0
+    },
+    "VIS_203": {
+      "visit_id": "VIS_203",
+      "customer_id": "CUST_03",
+      "appliance_id": "APP_104",
+      "slot_id": "SLOT_01",
+      "date": "2026-11-16",
+      "window": "09:00-12:00",
+      "issue": "Turntable not rotating",
+      "status": "completed",
+      "reschedule_count": 0
+    }
+  }
+}
