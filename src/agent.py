@@ -1,3 +1,4 @@
+from typing import Any, Dict, List, Optional
 def _default_http_llm_call(self, messages: List[Dict[str, str]], temperature: float) -> Dict[str, Any]:
         url = self.settings.provider_base_url.rstrip("/") + "/chat/completions"
         safe_temp = max(1e-8, float(temperature))
